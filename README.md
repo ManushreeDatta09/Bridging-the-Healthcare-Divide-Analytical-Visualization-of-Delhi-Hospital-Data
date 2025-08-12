@@ -1,0 +1,2 @@
+# Bridging-the-Healthcare-Divide-Analytical-Visualization-of-Delhi-Hospital-Data
+This project analyses hospital data from Delhi to uncover healthcare access gaps across districts. Using Excel and Power BI, it visualizes hospital distribution, bed capacity, and critical care availability. Findings reveal central areas are over-served while peripheral zones lack facilities, guiding equitable resource planning.
